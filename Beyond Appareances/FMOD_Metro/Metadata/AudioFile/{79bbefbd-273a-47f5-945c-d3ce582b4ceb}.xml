@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{79bbefbd-273a-47f5-945c-d3ce582b4ceb}">
+		<property name="assetPath">
+			<value>Music_Level.wav</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>106.66666666666667</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{1965c51b-6d5e-4ca0-872a-84b5058da34f}</destination>
+		</relationship>
+	</object>
+</objects>

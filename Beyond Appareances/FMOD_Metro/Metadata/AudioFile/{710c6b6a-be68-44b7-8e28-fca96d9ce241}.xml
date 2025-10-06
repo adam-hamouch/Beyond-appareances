@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{710c6b6a-be68-44b7-8e28-fca96d9ce241}">
+		<property name="assetPath">
+			<value>ESM_Suction_Phantom_Blip_2_Glitch_Robotic_Technology_Hi_Tech_Futuristic_Game_Tone_Science_UFO_Space_User_Pick_Up_Arcade_Dark.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>96</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.48740625</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{1965c51b-6d5e-4ca0-872a-84b5058da34f}</destination>
+		</relationship>
+	</object>
+</objects>

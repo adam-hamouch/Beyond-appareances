@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{43dee05f-8281-4bcb-8690-11bdbb047a0f}">
+		<property name="assetPath">
+			<value>FS_Mud_Run_01.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.61650000000000005</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{1965c51b-6d5e-4ca0-872a-84b5058da34f}</destination>
+		</relationship>
+	</object>
+</objects>

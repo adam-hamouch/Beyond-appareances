@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: New Table_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: a9fb719fc41802249a92b85fca4596e3, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 376718970880
+    m_Localized: Start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16171398287360
+    m_Localized: Quit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16839769018368
+    m_Localized: Music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17123853422592
+    m_Localized: Back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31321455022080
+    m_Localized: Victory
+    m_Metadata:
+      m_Items: []
+  - m_Id: 31378791157760
+    m_Localized: Next
+    m_Metadata:
+      m_Items: []
+  - m_Id: 38007372730368
+    m_Localized: Restore this object to its owner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39492974235648
+    m_Localized: Congratulations ! You finished the game !
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39496249987072
+    m_Localized: Return to menu
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

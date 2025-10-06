@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MixerGroup" id="{a3481845-7c76-49c2-b70b-e1f282d00986}">
+		<property name="color">
+			<value>Magenta</value>
+		</property>
+		<property name="name">
+			<value>Music Bus</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{105a8b0a-8c0e-461b-bbee-f80365e71838}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{c8404ab2-5a17-47e8-8a40-5c4be3c9c93e}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{f4a48eba-7cad-4054-a0ff-2fca001c2136}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{105a8b0a-8c0e-461b-bbee-f80365e71838}">
+		<relationship name="effects">
+			<destination>{c1f2ea04-57aa-43b2-b96c-1a877f889962}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{c8404ab2-5a17-47e8-8a40-5c4be3c9c93e}" />
+	<object class="MixerBusFader" id="{c1f2ea04-57aa-43b2-b96c-1a877f889962}" />
+</objects>

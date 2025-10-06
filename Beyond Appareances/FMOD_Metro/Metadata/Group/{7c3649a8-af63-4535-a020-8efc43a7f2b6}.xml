@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MixerGroup" id="{7c3649a8-af63-4535-a020-8efc43a7f2b6}">
+		<property name="color">
+			<value>Blue</value>
+		</property>
+		<property name="name">
+			<value>SFX Bus</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{214b59e5-ac58-4e05-ace4-1f158f25484f}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{b118515a-9a71-4a96-936e-e92fddc8ca8f}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{f4a48eba-7cad-4054-a0ff-2fca001c2136}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{214b59e5-ac58-4e05-ace4-1f158f25484f}">
+		<relationship name="effects">
+			<destination>{9e9b6ec6-f371-4962-9db0-0564305b7c71}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{b118515a-9a71-4a96-936e-e92fddc8ca8f}" />
+	<object class="MixerBusFader" id="{9e9b6ec6-f371-4962-9db0-0564305b7c71}" />
+</objects>

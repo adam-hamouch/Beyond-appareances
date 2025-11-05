@@ -2,7 +2,7 @@ Beyond Appearances 🎮
 
 Grand Prix Winner – ISART Game Week
 
-Vidéo : https://www.youtube.com/watch?v=N6IW2bp2GpU&t=9s
+Trailer : https://www.youtube.com/watch?v=fDG-dwNwCpo
 itchio : https://sophoss.itch.io/beyond-appearances
 
 Overview
